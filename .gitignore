@@ -1,0 +1,21 @@
+# Secrets (never upload these)
+.env
+
+# Databases (user accounts and uploaded data)
+users.db
+company.db
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db

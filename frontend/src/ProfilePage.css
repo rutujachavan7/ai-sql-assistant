@@ -1,0 +1,222 @@
+.profile-page {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 22px 24px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.profile-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: rise 0.3s ease-out;
+}
+
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.profile-avatar {
+  flex-shrink: 0;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 46px;
+  background: var(--accent-soft);
+  border: 2px solid var(--accent);
+  box-shadow: 0 8px 26px rgba(62, 210, 202, 0.2);
+}
+
+.profile-hero-text {
+  min-width: 0;
+}
+
+.profile-hero-text h2 {
+  margin: 0 0 2px;
+  font-size: 22px;
+  overflow-wrap: anywhere;
+}
+
+.profile-hero-text p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-soft);
+  overflow-wrap: anywhere;
+}
+
+.profile-hero-text .profile-meta {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.stat-icon { font-size: 20px; }
+
+.stat-value {
+  margin-top: 6px;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.stat-label {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.profile-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.profile-card h3 {
+  margin: 0 0 14px;
+  font-size: 15px;
+}
+
+.pf-field {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.pf-field > span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.pf-field input {
+  width: 100%;
+  font-family: 'Sora', sans-serif;
+  font-size: 14.5px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--input-bg);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.pf-field input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.pf-field input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.avatar-option {
+  aspect-ratio: 1;
+  font-size: 28px;
+  border-radius: 14px;
+  border: 2px solid var(--border-strong);
+  background: var(--input-bg);
+  cursor: pointer;
+  transition: transform 0.12s, border-color 0.15s;
+}
+
+.avatar-option:hover { transform: translateY(-2px); }
+
+.avatar-option-active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.pf-message {
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.pf-message-ok {
+  color: #4CAF50;
+  background: rgba(76, 175, 80, 0.1);
+  border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.pf-message-error {
+  color: var(--error);
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid rgba(255, 107, 107, 0.25);
+}
+
+.pf-save {
+  height: 42px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 12px;
+  font-family: 'Sora', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #2FB5AE, #3E8FD2);
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.15s;
+}
+
+.pf-save:hover:not(:disabled) { transform: translateY(-1px); }
+.pf-save:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.pf-note {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+/* The user card in the sidebar is now a button that opens the profile */
+button.user-card {
+  width: 100%;
+  text-align: left;
+  font-family: 'Sora', sans-serif;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+button.user-card:hover { border-color: var(--accent); }
+
+@media (max-width: 560px) {
+  .profile-page { padding: 14px; }
+  .profile-avatar { width: 72px; height: 72px; font-size: 38px; }
+  .profile-hero-text h2 { font-size: 19px; }
+}
