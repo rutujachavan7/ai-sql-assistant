@@ -2,6 +2,24 @@
 
 Chat with your database in plain English. Type a question, and the app writes the SQL, runs it, shows the result as a table or chart, and explains it in simple words. You can also upload your own CSV or Excel file and ask questions about it.
 
+## Screenshots
+
+**Login**
+
+![Login screen](screenshots/login.png)
+
+**Welcome screen after login**
+
+![Welcome screen](screenshots/home.png)
+
+**Asking a question: SQL, result table and AI insight**
+
+![Chat with results](screenshots/chat.png)
+
+**Output of a question: SQL, result table and AI insight**
+
+![Chat with results](screenshots/chat1.png)
+
 ## Features
 
 - **Natural language to SQL:** ask "Total purchases by city" and get the SQL, the result, and a short explanation
