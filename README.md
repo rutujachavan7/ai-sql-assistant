@@ -59,8 +59,8 @@ AI_TextSQL_Assistant/
 ### 1. Get the code
 
 ```bash
-git clone https://github.com/rutujachavan7/YOUR-REPO-NAME.git
-cd YOUR-REPO-NAME
+git clone https://github.com/rutujachavan7/ai-sql-assistant.git
+cd ai-sql-assistant
 ```
 
 ### 2. Set up the backend
